@@ -1,1 +1,0 @@
-Tutorial on how to create a movie rating website for beginners. 
