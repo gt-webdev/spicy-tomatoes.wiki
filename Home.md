@@ -1,1 +1,1 @@
-Welcome to the spicy-tomatoes wiki!
+Welcome to the spicy-tomatoes tutorial! Please go to the "Intro" section.
